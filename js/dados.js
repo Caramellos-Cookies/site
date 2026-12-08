@@ -24,8 +24,8 @@ window.CARAMELLOS = {
       peso: "≈ 90g",
       preco: 12,
       selo: "O clássico",
-      foto: "img/fotos/tradicional-flor-de-sal.jpg",
-      itens: ["Massa amanteigada", "Gotas de chocolate meio amargo"]
+      foto: "img/fotos/tradicional-mao.jpg",
+      itens: ["Massa amanteigada", "Chocolate meio amargo Nestlé"]
     },
     {
       id: "doce-de-leite",
@@ -33,8 +33,8 @@ window.CARAMELLOS = {
       peso: "≈ 100g · 80g de massa + 20g de recheio",
       preco: 12,
       selo: "Recheado",
-      foto: "img/fotos/doce-de-leite-trio.jpg",
-      itens: ["Massa amanteigada", "Recheio de doce de leite", "Castanha-do-pará"]
+      foto: "img/fotos/doce-de-leite-mao.jpg",
+      itens: ["Massa amanteigada", "Recheio de doce de leite Rocca", "Castanha-do-pará"]
     },
     {
       id: "nutella",
@@ -42,7 +42,7 @@ window.CARAMELLOS = {
       peso: "≈ 100g · 80g de massa + 20g de recheio",
       preco: 14,
       selo: "Recheado",
-      foto: null,
+      foto: "img/fotos/nutella-mao.jpg",
       itens: ["Massa amanteigada", "Recheio de Nutella"]
     }
   ],
@@ -55,28 +55,16 @@ window.CARAMELLOS = {
       grupo: "Unidade",
       linhas: [
         { produto: "Cookie Tradicional", qtd: "1 un.", valor: "R$ 12,00" },
-        { produto: "Doce de Leite com Castanha", qtd: "1 un.", valor: "R$ 12,00" },
+        { produto: "Doce de Leite com Castanha do Pará", qtd: "1 un.", valor: "R$ 12,00" },
         { produto: "Cookie de Nutella", qtd: "1 un.", valor: "R$ 14,00" }
-      ]
-    },
-    {
-      grupo: "Combos",
-      linhas: [
-        { produto: "Combo Trio (1 de cada sabor)", qtd: "3 un.", valor: "R$ 34,00" },
-        { produto: "Combo Tradicional", qtd: "4 un.", valor: "R$ 36,00" }
-      ]
-    },
-    {
-      grupo: "Kits",
-      linhas: [
-        { produto: "Kit Presente (caixinha + cartão)", qtd: "6 un.", valor: "R$ 70,00" },
-        { produto: "Kit Festa", qtd: "12 un.", valor: "R$ 130,00" }
       ]
     },
     {
       grupo: "Encomendas especiais",
       linhas: [
-        { produto: "Eventos, empresas, lembrancinhas", qtd: "a partir de 20 un.", valor: "sob consulta" }
+        { produto: "Eventos corporativos e confraternizações", qtd: "a partir de 20 un.", valor: "sob consulta" },
+        { produto: "Festas infantis e comemorações", qtd: "a partir de 20 un.", valor: "sob consulta" },
+        { produto: "Brindes para empresas", qtd: "a partir de 20 un.", valor: "sob consulta" }
       ]
     }
   ],
@@ -158,15 +146,9 @@ window.CARAMELLOS = {
 
   // ---------- INSTAGRAM ----------
   galeria: [
-    { foto: "img/fotos/tradicional-close.jpg", alt: "Cookies tradicionais com pedaços de chocolate e flor de sal" },
     { foto: "img/cookie-doce-de-leite.jpg", alt: "Arte Pausa! com cookie de doce de leite com castanha-do-pará" },
-    { foto: "img/fotos/doce-de-leite-aberto.jpg", alt: "Cookie de doce de leite partido mostrando o recheio" },
     { foto: "img/lembretes-gentis.jpg", alt: "Cookie de chocolate sobre azulejos vermelhos com o texto Lembretes gentis para você" },
-    { foto: "img/fotos/fornada-bandeja-2.jpg", alt: "Bandeja de cookies tradicionais saindo do forno" },
-    { foto: "img/cookie-tradicional-mao.jpg", alt: "Mão segurando um cookie tradicional com o adesivo da Caramellos" },
-    { foto: "img/fotos/fornada-bandeja.jpg", alt: "Bandeja cheia de cookies tradicionais recém-assados" },
-    { foto: "img/fotos/doce-de-leite-inteiro.jpg", alt: "Cookie de doce de leite coberto de castanha-do-pará picada" },
-    { foto: "img/fotos/tradicional-trio.jpg", alt: "Três cookies tradicionais com pedaços de chocolate" }
+    { foto: "img/cookie-tradicional-mao.jpg", alt: "Mão segurando um cookie tradicional com o adesivo da Caramellos" }
   ],
 
   // ---------- FEEDBACKS DE CLIENTES ----------

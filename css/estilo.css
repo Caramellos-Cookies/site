@@ -223,7 +223,17 @@ p { margin: 0 0 1em; }
 /* ---------- quem faz ---------- */
 .historia { display: grid; gap: 28px; align-items: center; }
 .historia__img { text-align: center; }
-.historia__img img { width: min(300px, 56vw); margin: auto; filter: drop-shadow(0 14px 18px rgba(0,0,0,.35)); animation: flutua 5s ease-in-out infinite; }
+/* título que cabe numa linha só no computador */
+#encomendar .cab, .cab--larga { max-width: 960px; }
+@media (min-width: 760px) { .titulo-uma-linha { white-space: nowrap; font-size: clamp(2rem, 4vw, 3rem); } }
+
+/* foto da Iraê: moldura creme de adesivo, levemente inclinada, com a mascote carimbada no canto */
+.foto-irae { position: relative; width: min(320px, 72vw); margin: 0 auto; }
+.foto-irae__foto {
+  display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 30%;
+  border-radius: 28px; border: 10px solid var(--creme); background: var(--creme);
+  transform: rotate(-3deg); box-shadow: 0 22px 40px -14px rgba(0,0,0,.5);
+}
 .assinatura {
   display: inline-block; margin-top: 14px; background: var(--creme); color: var(--vermelho);
   font: 700 1.3rem/1.1 var(--titulo); padding: .5em 1.1em; border-radius: 14px; transform: rotate(-3deg); box-shadow: var(--sombra);
